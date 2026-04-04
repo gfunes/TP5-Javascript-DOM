@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Trabajo Practico Numero 5 -Ejercicio Nro 1 Javascript - DOM"
+    />
+    <meta name="author" content="Gabriel Funes" />
+    <title>Ejercicio Nro 2- ***DOM***</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="container my-3">
+    <h1 class="text-center m-5">EJERCICIO Nro. 2 JAVASCRIPT - DOM -</h1>
+    <div class="container mt-5">
+      <div class="card shadow p-4">
+         <h2 class="text-center mb-4">Carga los datos de la Persona</h2>
+        <form class="row g-3 needs-validation" novalidate>
+  <div class="col-md-4">
+    <label for="Nombre" class="form-label">Nombre</label>
+    <input type="text" class="form-control" id="Nombre" value="Nombre" required>
+      </div>
+  <div class="col-md-4">
+    <label for="edad" class="form-label">Edad</label>
+    <input type="number" class="form-control" id="edad"  required>
+    
+  </div>
+  <div class="col-md-4">
+    <label for="DNI" class="form-label">DNI</label>
+        <div class="input-group has-validation">
+        <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+          </div>
+  </div>
+  <div class="col-md-6">
+    <label for="sexo" class="form-label">Sexo</label>
+    <select class="form-select" id="validationCustom04" required>
+    <option selected disabled value="">Elija...</option>
+    <option>Hombre</option>
+    <option>Mujer</option>
+    </select>
+  </div>
+  <div class="col-md-3">
+        <label for="Peso" class="form-label">Peso</label>
+    <input type="number" class="form-control" id="peso" required>
+      </div>
+  
+  <div class="col-md-3">
+        <label for="altura" class="form-label">Altura</label>
+    <input type="number" class="form-control" id="altura" required>
+      </div>
+      <div class="col-md-3">
+        <label for="anionac" class="form-label">Año Nacimiento</label>
+    <input type="number" class="form-control" id="anionac" required>
+      </div>
+  
+  <div class="col-12 text-center" >
+    <button class="btn btn-primary" type="submit">Enviar Datos</button>
+  </div>
+</form>
+<div
+          id="MostrarGeneracion"
+          class="text-center mt-4 fw-bold text-success"
+        ></div>
+<div class="text-center">
+            <button id="btnMostarGen" class="btn btn-success">Mostar Generacion</button>
+          </div>
+        
+
+        
+
+        
+<div class="text-center ">
+    <a id="VolverInicio" href="../index.html" class="button-link ">Volver Pagina Inicio</a>
+      
+</div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="../js/ejercicio2.js"></script>
+  </body>
+</html>
