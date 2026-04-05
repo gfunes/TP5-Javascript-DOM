@@ -1,10 +1,10 @@
 const startBtn = document.getElementById("start");
 const stopBtn = document.getElementById("stop");
 const resetBtn = document.getElementById("reset");
-let hora = 00;
-let minuto = 00;
-let segundo = 00;
-let cuenta = 00;
+let hora = 0;
+let minuto = 0;
+let segundo = 0;
+let cuenta = 0;
 
 startBtn.addEventListener("click", function () {
   timer = true;
