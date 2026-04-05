@@ -23,42 +23,42 @@
     <div class="container mt-5">
       <div class="card shadow p-4">
          <h2 class="text-center mb-4">Carga los datos de la Persona</h2>
-        <form class="row g-3 needs-validation" novalidate>
+        <form class="row g-3 " id="formDatos" >
   <div class="col-md-4">
-    <label for="Nombre" class="form-label">Nombre</label>
-    <input type="text" class="form-control" id="Nombre" value="Nombre" required>
+    <label for="nombre" class="form-label">Nombre</label>
+    <input type="text" name="nombre" class="form-control" id="nombre"  required>
       </div>
   <div class="col-md-4">
     <label for="edad" class="form-label">Edad</label>
-    <input type="number" class="form-control" id="edad"  required>
+    <input type="number" name="edad" class="form-control" id="edad"  required>
     
   </div>
   <div class="col-md-4">
-    <label for="DNI" class="form-label">DNI</label>
+    <label for="dni" class="form-label">DNI</label>
         <div class="input-group has-validation">
-        <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+        <input type="text" name="dni" class="form-control" id="dni" aria-describedby="inputGroupPrepend" required>
           </div>
   </div>
   <div class="col-md-6">
     <label for="sexo" class="form-label">Sexo</label>
-    <select class="form-select" id="validationCustom04" required>
+    <select class="form-select" id="sexo" name="sexo" required>
     <option selected disabled value="">Elija...</option>
     <option>Hombre</option>
     <option>Mujer</option>
     </select>
   </div>
   <div class="col-md-3">
-        <label for="Peso" class="form-label">Peso</label>
-    <input type="number" class="form-control" id="peso" required>
+        <label for="peso" class="form-label">Peso</label>
+    <input type="number" name="peso" class="form-control" id="peso" required>
       </div>
   
   <div class="col-md-3">
         <label for="altura" class="form-label">Altura</label>
-    <input type="number" class="form-control" id="altura" required>
+    <input type="number" name="altura" class="form-control" id="altura" required>
       </div>
       <div class="col-md-3">
         <label for="anionac" class="form-label">Año Nacimiento</label>
-    <input type="number" class="form-control" id="anionac" required>
+    <input type="number" name="anionac" class="form-control" id="anionac" required>
       </div>
   
   <div class="col-12 text-center" >
