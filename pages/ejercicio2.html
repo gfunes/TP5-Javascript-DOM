@@ -62,17 +62,21 @@
       </div>
   
   <div class="col-12 text-center" >
-    <button class="btn btn-primary" type="submit">Enviar Datos</button>
+    <button class="btn btn-primary" id="btnenviar" type="submit">Enviar Datos</button>
   </div>
 </form>
 <div id="MostrarGeneracion" class="text-center mt-4 fw-bold text-success"
         ></div>
-<div class="text-center">
-               </div>
-         <button id="btnGen" class="btn btn-success">Mostar Generacion</button>
-                
+<div class="text-center" id="PanelGeneracion">
+     <button id="btnGen" class="btn btn-success m-3 d-none">Mostar Generacion</button>
+         <button id="btnDatos" class="btn btn-success m-3 d-none">Mostar Datos</button>
+                       
+</div>
+  <div class=" text-center alert alert-info d-none " id="panel" role="alert" >
+  
+</div>          
      
-       <div class="text-center " id="muestraGen">
+       <div class="text-center alert alert-info d-none " id="muestraDatos">
 <p id="datoanio"></p>
        </div> 
 
