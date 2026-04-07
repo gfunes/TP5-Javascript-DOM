@@ -13,7 +13,8 @@ btnComenzar.addEventListener("click", () => {
   juegoDiv.classList.remove("d-none");
   inputNumero.value = "";
   alert("Se generó un número entre 1 y 50. ¡Adivina!");
-  console.log("Número mágico:", numeroMagico); // para pruebas
+  console.log("Número mágico:", numeroMagico); 
+  btnComenzar.classList.add("disabled")// para pruebas
 });
 
 
