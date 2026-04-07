@@ -22,7 +22,7 @@ function cargaDatos(e) {
     anionac,
 
     mostrarGeneracion: function () {
-      let texto = ""; // return this.anionac
+      let texto = ""; 
       const anio = this.anionac;
       switch (true) {
         case anio <= 1948:
